@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0172/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大孔雀呪王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0985.xml
+    old_id: T19n0985
+hash: sha256:0fc11b94caba943627fed23ab3a38b3b46a88f80ef741f74fb3b58f9baae9caf

@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6j0172/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0172/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大孔雀呪王經
+  identifiers:
+    krp: KR6j0172
+    cbeta: T19n0985
+    cbeta_old_id: T19n0985
+    authorityid: CA0000626
+    json_key: T0985
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0985.xml
+    old_id: T19n0985
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0172_000-T.yaml, hash: 'sha256:0fc11b94caba943627fed23ab3a38b3b46a88f80ef741f74fb3b58f9baae9caf'}
+  - {seq: 1, filename: KR6j0172_001-T.yaml, hash: 'sha256:a4e27bf4e85cc3d7724b08c36170494c85063fc7787ddf50e3fde02bdc164da7'}
+  - {seq: 2, filename: KR6j0172_002-T.yaml, hash: 'sha256:947ccade798a56a7340e933bc192617f5ab0acc120d99a7908eba1c375550043'}
+  - {seq: 3, filename: KR6j0172_003-T.yaml, hash: 'sha256:e730c6d7634c0777b33db1d022d32ca29abe0865bd3ebc6a0333f81a836cd9b1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0172_000-T.markers.yaml, hash: 'sha256:62c7dace4a9fe52ed9acfc117aa5d158d496f00e40ce479b95fde788406967c3'}
+  - {seq: 1, role: markers, filename: assets/KR6j0172_001-T.markers.yaml, hash: 'sha256:5d7532831a6addaccf2655b8e81f970435d416d9623245113f06e80f3846a882'}
+  - {seq: 2, role: markers, filename: assets/KR6j0172_002-T.markers.yaml, hash: 'sha256:e0bc20fa9eb24f685c83cd460c9865ffd103e18529f440cacf0ba31c729f460d'}
+  - {seq: 3, role: markers, filename: assets/KR6j0172_003-T.markers.yaml, hash: 'sha256:f1be82bb84681486d5755ee50c9b0eb5603af02d8eeaa8455a3c3cf17b496e3a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0172_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6651
+  label: 佛說大孔雀呪王經卷上前方便法
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0172_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8734
+  label: 佛說大孔雀呪王經卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0172_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7487
+  label: 佛說大孔雀呪王經卷下
+  type: juan
+  level: 1
+hash: sha256:fe392d9e8c38d03daecc22ab894a3e72a7872feca698e53e3864a1abc4b68d6f

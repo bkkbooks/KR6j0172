@@ -34,13 +34,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0172_000.yaml, hash: 'sha256:0fc11b94caba943627fed23ab3a38b3b46a88f80ef741f74fb3b58f9baae9caf'}
-  - {seq: 1, filename: KR6j0172_001.yaml, hash: 'sha256:651a9302cbd9720ef09c6416a0cb2bc1057bee3b1a674de859e835c83c43f3a5'}
-  - {seq: 2, filename: KR6j0172_002.yaml, hash: 'sha256:a715762ac17f78d4a54165b8c0aeeb4060c4c4abdc1904a7122335c1dde085af'}
-  - {seq: 3, filename: KR6j0172_003.yaml, hash: 'sha256:69b16f948ae171a8c7e23c6222411f2bc7519634760f94cc3dff9eeaf3df3f30'}
+  - {seq: 1, filename: KR6j0172_001.yaml, hash: 'sha256:a4e27bf4e85cc3d7724b08c36170494c85063fc7787ddf50e3fde02bdc164da7'}
+  - {seq: 2, filename: KR6j0172_002.yaml, hash: 'sha256:947ccade798a56a7340e933bc192617f5ab0acc120d99a7908eba1c375550043'}
+  - {seq: 3, filename: KR6j0172_003.yaml, hash: 'sha256:e730c6d7634c0777b33db1d022d32ca29abe0865bd3ebc6a0333f81a836cd9b1'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0172_001.markers.yaml, hash: 'sha256:7858279fee06a99aa8d2ebfed22a9f44ddb0c02dd93687e0f3bb29c75b6b4e4f'}
-  - {seq: 2, role: markers, filename: assets/KR6j0172_002.markers.yaml, hash: 'sha256:2ad1c52749eb0db44d0e8532988d3aa08d20588daeda7b8713358d0eac849817'}
-  - {seq: 3, role: markers, filename: assets/KR6j0172_003.markers.yaml, hash: 'sha256:23163ef36d67d2a553b72a68c29ac18576ce3c46a6d1b8c4799e620ecd4e1eab'}
+  - {seq: 0, role: markers, filename: assets/KR6j0172_000.markers.yaml, hash: 'sha256:3548f295fec1743878827a2da608eb22867ab67297037faccf971c0662afe903'}
+  - {seq: 1, role: markers, filename: assets/KR6j0172_001.markers.yaml, hash: 'sha256:38f9c22d203b9891412f87bd951d92b982a9ae06061655febdc0907269d2030a'}
+  - {seq: 2, role: markers, filename: assets/KR6j0172_002.markers.yaml, hash: 'sha256:2e87f1910f85ea1b9e04f37a212b474f55d437232df599ed75d807358d6ee0db'}
+  - {seq: 3, role: markers, filename: assets/KR6j0172_003.markers.yaml, hash: 'sha256:63f1172cc960056fd4c3820eff324c096227251602d8eeb7d22a11b9992be19a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -72,7 +73,4 @@ table_of_contents:
   label: 佛說大孔雀呪王經卷下
   type: juan
   level: 1
-hash: sha256:0eb81f6d87b480d87acc5264d9b4c6fb559fb4bb9ad5cac2325adb14cbdbabfb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:773c4bfd35a8bdeb9269fa5cce4f4957c4c239e676a1546e1ddb6a15af820973

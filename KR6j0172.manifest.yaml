@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0172/v1
 canonical_location: https://kanripo.org/bkk/KR6j0172/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說大孔雀呪王經
   identifiers:
@@ -34,14 +34,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0172_000.yaml, hash: 'sha256:0fc11b94caba943627fed23ab3a38b3b46a88f80ef741f74fb3b58f9baae9caf'}
-  - {seq: 1, filename: KR6j0172_001.yaml, hash: 'sha256:a4e27bf4e85cc3d7724b08c36170494c85063fc7787ddf50e3fde02bdc164da7'}
-  - {seq: 2, filename: KR6j0172_002.yaml, hash: 'sha256:947ccade798a56a7340e933bc192617f5ab0acc120d99a7908eba1c375550043'}
-  - {seq: 3, filename: KR6j0172_003.yaml, hash: 'sha256:e730c6d7634c0777b33db1d022d32ca29abe0865bd3ebc6a0333f81a836cd9b1'}
+  - {seq: 1, filename: KR6j0172_001.yaml, hash: 'sha256:f13e4f3b7ca7ddd7022c40e0abbc80a4b6c9e6b70e2fe1087c94bb8fe8d983e8'}
+  - {seq: 2, filename: KR6j0172_002.yaml, hash: 'sha256:4eabc356d6ba91afbea2d6b3f8053191cfe42a5758a6a545d4416c144634ac14'}
+  - {seq: 3, filename: KR6j0172_003.yaml, hash: 'sha256:054fb0155ad3ced45754fba02948dd808c91ea4eb014c64f2019b6d10a1829e3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0172_000.markers.yaml, hash: 'sha256:3548f295fec1743878827a2da608eb22867ab67297037faccf971c0662afe903'}
-  - {seq: 1, role: markers, filename: assets/KR6j0172_001.markers.yaml, hash: 'sha256:38f9c22d203b9891412f87bd951d92b982a9ae06061655febdc0907269d2030a'}
-  - {seq: 2, role: markers, filename: assets/KR6j0172_002.markers.yaml, hash: 'sha256:2e87f1910f85ea1b9e04f37a212b474f55d437232df599ed75d807358d6ee0db'}
-  - {seq: 3, role: markers, filename: assets/KR6j0172_003.markers.yaml, hash: 'sha256:63f1172cc960056fd4c3820eff324c096227251602d8eeb7d22a11b9992be19a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0172_001.markers.yaml, hash: 'sha256:7c0766d810d5592a1a8048130a5a800b8958801aaf59a0e00c5d12466adb94ec'}
+  - {seq: 2, role: markers, filename: assets/KR6j0172_002.markers.yaml, hash: 'sha256:f5fc84ccf31b4a0e4e947070823bed7405bca33e2c02139c80f43f51c9acbcee'}
+  - {seq: 3, role: markers, filename: assets/KR6j0172_003.markers.yaml, hash: 'sha256:625a803a000df10f24c6d2c4262cf1e58208cf8baf7aaf5beed98e76218b4903'}
 table_of_contents:
 - ref:
     seq: 1
@@ -73,4 +73,7 @@ table_of_contents:
   label: 佛說大孔雀呪王經卷下
   type: juan
   level: 1
-hash: sha256:773c4bfd35a8bdeb9269fa5cce4f4957c4c239e676a1546e1ddb6a15af820973
+hash: sha256:3c7edbb9167f6d71ea7da08b956bbe88d61f87506612d3f16acc1bc05790f0fd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
